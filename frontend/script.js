@@ -4,8 +4,7 @@
    C++ / WebAssembly Integration
    ========================================================= */
 
-import createCpuModule from "./wasm/cpu_engine.js";
-
+import createCpuModule from "./cpu_engine.js";
 /* =========================================================
    1. DOM HELPERS
    ========================================================= */
